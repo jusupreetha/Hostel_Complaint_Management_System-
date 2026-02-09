@@ -1,0 +1,50 @@
+/* ===== Global Theme ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f1f3f6, #e5e7eb);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background-color: #1f2937 !important; /* dark grey */
+}
+
+/* ===== Cards ===== */
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+    background-color: #111827;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #000000;
+}
+
+.btn-outline-primary {
+    color: #111827;
+    border-color: #111827;
+}
+
+.btn-outline-primary:hover {
+    background-color: #111827;
+    color: #ffffff;
+}
+
+/* ===== Headings ===== */
+h4, h5, h6 {
+    font-weight: 600;
+}
+
+/* ===== Form labels ===== */
+label {
+    font-weight: 500;
+}
